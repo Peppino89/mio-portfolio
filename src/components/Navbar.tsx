@@ -6,9 +6,11 @@ import { Code2, Menu, X } from "lucide-react";
 
 const navLinks = [
   { name: "Chi sono", href: "#about" },
+  { name: "Competenze", href: "#skills" },
   { name: "Progetti", href: "#projects" },
   { name: "Esperienza", href: "#experience" },
   { name: "Contatti", href: "#contact" },
+  
 ];
 
 export default function Navbar() {
