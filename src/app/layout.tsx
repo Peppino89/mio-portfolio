@@ -20,7 +20,7 @@ export default function RootLayout({ children }: { children: React.ReactNode; })
   return (
 
     <html lang="it" className="dark">
-      <body className={`${jakarta.className} bg-zinc-950 text-zinc-100 antialiased overflow-x-hidden`}>
+      <body className={`${jakarta.className} antialiased overflow-x-hidden`}>
         {children}
         </body>
     </html>

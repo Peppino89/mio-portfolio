@@ -27,7 +27,7 @@ export default function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/80 py-3"
+        ? "bg-[#050d1a]/90 backdrop-blur-md border-b border-slate-800/80 py-3"
           : "bg-transparent py-5"
       }`}
     >
@@ -36,28 +36,28 @@ export default function Navbar() {
           href="#"
           className="flex items-center gap-2 font-bold text-lg tracking-tight text-white group"
         >
-          <span className="p-2 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 group-hover:bg-indigo-500/20 transition">
-            <Code2 className="w-5 h-5" />
+          <span className="inline-flex shrink-0 items-center justify-center p-2 rounded-xl bg-sky-500/10 border border-sky-500/30 text-sky-400 group-hover:bg-sky-500/20 transition">
+            <Code2 className="w-6 h-6" aria-hidden="true" />
           </span>
           <span>
-            Giuseppe<span className="text-indigo-400">.dev</span>
+            Giuseppe<span className="text-sky-400">.dev</span>
           </span>
         </a>
 
         {/* Menu Desktop */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-zinc-400 hover:text-white transition"
+              className="text-sm font-medium text-slate-400 hover:text-white transition"
             >
               {link.name}
             </a>
           ))}
           <a
             href="#contact"
-            className="px-4 py-2 rounded-full text-sm font-semibold bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-500/20 transition"
+            className="px-4 py-2 rounded-full text-sm font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 shadow-lg shadow-sky-500/20 transition"
           >
             Scrivimi
           </a>
@@ -66,7 +66,7 @@ export default function Navbar() {
         {/* Bottone Mobile */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="md:hidden p-2 text-zinc-400 hover:text-white"
+          className="lg:hidden p-2 text-slate-400 hover:text-white"
           aria-label="Menu"
         >
           {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -75,13 +75,13 @@ export default function Navbar() {
 
       {/* Menu Mobile */}
       {mobileOpen && (
-        <div className="md:hidden bg-zinc-900/95 backdrop-blur-lg border-b border-zinc-800 px-6 py-4 flex flex-col gap-4">
+        <div className="lg:hidden bg-[#050d1a]/95 backdrop-blur-lg border-b border-slate-800 px-6 py-4 flex flex-col gap-4">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className="text-sm font-medium text-zinc-300 hover:text-white"
+              className="text-sm font-medium text-slate-300 hover:text-white"
             >
               {link.name}
             </a>

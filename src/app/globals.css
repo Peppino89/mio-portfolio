@@ -1,20 +1,18 @@
 @import 'tailwindcss';
 
-html{
+html {
   scroll-behavior: smooth;
-  background-color: #0a192f;
-  color:#e6f1ff;
+  scroll-padding-top: 100px;
+  background-color: #050d1a;
+  color: #e6f1ff;
 }
 
-.bg-grid-pattern {
-  background-size: 40px 40px;
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+body {
+  background-color: #050d1a;
+  color: #e6f1ff;
 }
 
-::selection{
-background-color: rgba(56,189,248,0.3);
-color:#ffffff;
+::selection {
+  background-color: rgba(56, 189, 248, 0.3);
+  color: #ffffff;
 }
-

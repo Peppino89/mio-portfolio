@@ -20,28 +20,29 @@ const skillCategories: SkillCategory[] = [
         title: "Frontend Development",
         icon: <Code2 className="w-5 h-5 text-sky-400" />,
         skills: [
-            { name: "HTML5 & CSS3 / Tailwind", level: 90, label: "Avanzato" },
-            { name: "JavaScript (ES6+) / TypeScript", level: 85, label: "Avanzato" },
-            { name: "React / Next.js", level: 80, label: "Solido" },
-            { name: "Angular", level: 70, label: "Intermedio" },
+            { name: "HTML5 & CSS3", level: 75, label: "Solido" },
+            { name: "JavaScript / TypeScript", level: 65, label: "Intermedio" },
+            { name: "Angular", level: 65, label: "Intermedio" },
+            { name: "React", level: 60, label: "Intermedio" },
+            { name: "Next.js", level: 40, label: "In apprendimento" },
+            { name: "Tailwind CSS", level: 30, label: "In apprendimento" },
         ],
     },
     {
         title: "Backend & Programmazione",
         icon: <Server className="w-5 h-5 text-cyan-400" />,
         skills: [
-            { name: "Java", level: 75, label: "Solido" },
-            { name: "Node.js / REST API", level: 75, label: "Solido" },
-            { name: "SQL / Database Relazionali", level: 70, label: "Intermedio" },
+            { name: "Java / Spring Boot", level: 65, label: "Intermedio" },
+            { name: "Node.js / REST API", level: 60, label: "Intermedio" },
+            { name: "SQL / Database relazionali", level: 55, label: "Intermedio" },
         ],
     },
     {
         title: "Strumenti & Workflow",
         icon: <Wrench className="w-5 h-5 text-indigo-400" />,
         skills: [
-            { name: "Git & GitHub", level: 85, label: "Quotidiano" },
-            { name: "Metodologia Agile / Scrum", level: 80, label: "Enterprise" },
-            { name: "Vercel / Deploy CI-CD", level: 80, label: "Solido" },
+            { name: "Git & GitHub", level: 70, label: "Solido" },
+            { name: "Agile / Scrum", level: 60, label: "Esperienza in team" },
         ],
     },
 ];
@@ -64,8 +65,8 @@ export default function SkillsSection() {
                         Linguaggi & Tecnologie
                     </h2>
                     <p className="text-slate-400 mt-3 max-w-2xl">
-                        Lo stack che utilizzo ogni giorno per progettare interfacce moderne,
-                        sviluppare logiche applicative e collaborare in team.
+                        Le tecnologie che utilizzo nei progetti personali e nelle esperienze
+                        professionali, insieme a quelle che sto approfondendo.
                     </p>
                 </motion.div>
                 {/* Breve storia personale */}
@@ -91,7 +92,7 @@ export default function SkillsSection() {
                 </motion.div>
 
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
                     {skillCategories.map((category, catIndex) => (
                         <motion.div
                             key={category.title}
@@ -113,7 +114,7 @@ export default function SkillsSection() {
                             <div className="space-y-5">
                                 {category.skills.map((skill, skillIndex) => (
                                     <div key={skill.name}>
-                                        <div className="flex justify-between items-center text-sm mb-1.5">
+                                        <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-sm mb-1.5">
                                             <span className="font-medium text-slate-200">
                                                 {skill.name}
                                             </span>
@@ -147,3 +148,4 @@ export default function SkillsSection() {
         </section>
     );
 }
+
